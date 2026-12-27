@@ -1,0 +1,10 @@
+﻿---
+description: Guardrails for building and testing AI coding agents in this workspace
+globs: ["**/*"]
+alwaysApply: true
+---
+
+- Scope all edits strictly to the requested task; do not edit unrelated files.
+- Never commit or hardcode API keys, tokens, or secrets. Use `.env` (gitignored) or environment variables.
+- Prefer small, pure modules with explicit input/output types.
+- After modifying code or tests, run the relevant verification command and report exact pass/fail output.

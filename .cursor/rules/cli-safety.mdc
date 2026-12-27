@@ -1,0 +1,8 @@
+﻿---
+description: Destructive command and network guardrails for agent runs
+globs: ["scripts/**/*", "src/**/*"]
+alwaysApply: false
+---
+
+- Require confirmation before destructive filesystem commands, database migrations, or external network mutations.
+- Pin dependency versions and keep lockfiles consistent.
